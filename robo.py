@@ -1,0 +1,8 @@
+print("my name is robo")
+name = input("whats your name ")
+print("nice to meet you " + name + "!")
+food = input("whats your favrouite food ")
+print("i wish too have " + food + " someday")
+color = input("whats your favrouite color ")
+print("my favrouite color is too " + color + " !")
+print("so your name is " + name + " and your favroute food is " + food + " and your favrouite color is " + color )
